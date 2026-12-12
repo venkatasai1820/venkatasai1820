@@ -1,16 +1,34 @@
-## Hi there 👋
+☕ Java Full Stack Development
 
-<!--
-**venkatasai1820/venkatasai1820** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my Java Full Stack Development repository!
 
-Here are some ideas to get you started:
+This repository contains my Java programming practice, coding challenges, and problem-solving exercises.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Technologies Used
+
+- Java
+- OOPS Concepts
+- Collections Framework
+- Exception Handling
+- Arrays and Strings
+- Data Structures and Algorithms
+
+📚 Topics Covered
+
+- Core Java
+- Object-Oriented Programming
+- Java Collections
+- Sorting and Searching
+- String Manipulation
+- Recursion
+- Problem Solving
+
+🎯 Goal
+
+To improve my Java programming skills and develop real-world applications.
+
+👨‍💻 Developer
+
+Venkata Sai
+
+"GitHub Profile" (https://github.com/venkatasai1820)
